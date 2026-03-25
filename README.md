@@ -1,26 +1,25 @@
-\# NLP-Based News Scraper \& Summarizer
+# NLP-Based News Scraper \& Summarizer
 
 
 
 An NLP-based tool that scrapes news articles from URLs or raw text, summarizes them with adjustable length, and translates summaries into multiple languages using Python and NLP techniques.
 
 
+## Features
 
-\## Features
+- News scraping from URL or text
 
-\- News scraping from URL or text
+- Automatic summarization
 
-\- Automatic summarization
+- Length control (Short/Medium/Long)
 
-\- Length control (Short/Medium/Long)
+- Multilingual translation
 
-\- Multilingual translation
-
-\- Gradio interface
-
+- Gradio interface
 
 
-\## Tech Stack
+
+## Tech Stack
 
 Python, NLTK, BeautifulSoup, Transformers, Gradio
 
